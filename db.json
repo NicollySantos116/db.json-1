@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "grupo": "A",
+    "selecao": "Brasil",
+    "bandeira": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "id": "2",
+    "grupo": "A",
+    "selecao": "Japão",
+    "bandeira": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+    "id": "3",
+    "grupo": "B",
+    "selecao": "Estados Unidos",
+    "bandeira": "https://flagcdn.com/w320/us.png"
+  },
+  {
+    "id": "4",
+    "grupo": "B",
+    "selecao": "México",
+    "bandeira": "https://flagcdn.com/w320/mx.png"
+  },
+  {
+    "id": "5",
+    "grupo": "C",
+    "selecao": "Marrocos",
+    "bandeira": "https://flagcdn.com/w320/ma.png"
+  },
+  {
+    "id": "6",
+    "grupo": "C",
+    "selecao": "Croácia",
+    "bandeira": "https://flagcdn.com/w320/hr.png"
+  },
+  {
+    "id": "7",
+    "grupo": "D",
+    "selecao": "Coreia do Sul",
+    "bandeira": "https://flagcdn.com/w320/kr.png"
+  },
+  {
+    "id": "8",
+    "grupo": "D",
+    "selecao": "Senegal",
+    "bandeira": "https://flagcdn.com/w320/sn.png"
+  }
+]
